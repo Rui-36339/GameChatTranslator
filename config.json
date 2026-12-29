@@ -1,0 +1,21 @@
+{
+  "PresetName": "守望先锋 2 (左侧聊天框)",
+  "OcrLanguage": "en-US",
+  "TargetLanguage": "zh-CN",
+  "AutoHideSeconds": 6,
+  "OnlyTranslateChatBody": false,
+  "SkipChineseLines": true,
+  "CaptureRegion": {
+    "RatioX": 0.01,
+    "RatioY": 0.40,
+    "RatioWidth": 0.22,
+    "RatioHeight": 0.22
+  },
+  "Translation": {
+    "Provider": "SmartFree",
+    "Endpoint": "https://api.deepseek.com/v1/chat/completions",
+    "ApiKey": "",
+    "Model": "deepseek-chat",
+    "SystemPrompt": "你是一个游戏玩家翻译助手。请将游戏聊天正文简洁准确地翻译成简体中文，保留游戏黑话的自然表达，只输出译文，不要解释。"
+  }
+}
